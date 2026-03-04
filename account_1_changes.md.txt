@@ -1,0 +1,23 @@
+# Changes from v1 to v2
+
+## Business Hours
+v1: Monday to Friday 8 AM to 6 PM  
+v2: Monday to Friday 9 AM to 5 PM PST  
+
+Reason: Confirmed during onboarding call.
+
+---
+
+## Emergency Routing
+v1: Not specified  
+v2: Transfer to dispatcher  
+
+Reason: Client specified emergency routing in onboarding call.
+
+---
+
+## Transfer Timeout
+v1: Not specified  
+v2: 60 seconds  
+
+Reason: Defined during onboarding call.

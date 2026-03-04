@@ -1,0 +1,16 @@
+{
+    "account_id": "account_1",
+    "company_name": "FireSafe Systems",
+    "business_hours": "Monday to Friday 9 AM to 5 PM PST",
+    "services_supported": [
+        "sprinkler repair",
+        "fire alarm inspection"
+    ],
+    "emergency_definition": [
+        "sprinkler leaks",
+        "triggered fire alarms"
+    ],
+    "notes": "Data extracted from demo transcript",
+    "emergency_routing": "Transfer to dispatcher",
+    "transfer_timeout": "60 seconds"
+}

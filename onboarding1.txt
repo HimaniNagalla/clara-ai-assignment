@@ -1,0 +1,7 @@
+Company: FireSafe Systems
+
+Confirmed business hours are Monday to Friday 9 AM to 5 PM PST.
+
+Emergency sprinkler calls must transfer directly to the dispatcher.
+
+If transfer fails after 60 seconds dispatch team should be notified.
